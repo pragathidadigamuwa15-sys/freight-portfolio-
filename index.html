@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pragathi Dadigamuwa | Client Operations Portfolio – Freight Forwarding</title>
+<meta name="description" content="Work-samples portfolio of Pragathi Dadigamuwa for graduate Client Operations Coordinator roles in international freight forwarding: shipment tracking, export documentation, supplier coordination and client communication.">
+<style>
+  :root{
+    --navy:#0f2a3f; --navy-2:#173a55; --ink:#1d2731; --muted:#5b6875; --line:#dfe4e8;
+    --paper:#f6f4ef; --card:#ffffff; --teal:#0e7c86; --teal-soft:#e3f2f2;
+    --amber:#b7791f; --amber-soft:#fbf1df; --red:#b4413b; --red-soft:#f9e6e4; --green:#2f7d4f; --green-soft:#e5f3ea;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", Consolas, "Liberation Mono", monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;font-size:16px}
+  a{color:var(--teal)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* Nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(15,42,63,.97);color:#fff}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+  nav .brand{font-family:var(--serif);font-size:18px;letter-spacing:.3px;white-space:nowrap}
+  nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;overflow-x:auto}
+  nav a{color:#cfe0ea;text-decoration:none;font-size:14px;white-space:nowrap}
+  nav a:hover{color:#fff}
+
+  /* Hero */
+  header.hero{background:var(--navy);color:#fff;padding:64px 0 56px;position:relative;overflow:hidden}
+  header.hero::after{content:"";position:absolute;inset:0;background:
+     repeating-linear-gradient(90deg,transparent 0 119px,rgba(255,255,255,.04) 119px 120px),
+     repeating-linear-gradient(0deg,transparent 0 119px,rgba(255,255,255,.04) 119px 120px);pointer-events:none}
+  .eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:#8fd3d8}
+  h1{font-family:var(--serif);font-weight:normal;font-size:clamp(36px,5vw,54px);line-height:1.1;margin:10px 0 14px}
+  .hero p.lede{font-size:19px;max-width:720px;color:#dbe6ee;margin:0 0 26px}
+  .route{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;color:#8fd3d8;margin-bottom:26px;flex-wrap:wrap}
+  .route .dot{width:9px;height:9px;border-radius:50%;background:#8fd3d8}
+  .route .dash{flex:0 1 60px;border-top:1px dashed #8fd3d8;min-width:24px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 18px;border-radius:6px;text-decoration:none;font-weight:600;font-size:15px}
+  .btn.primary{background:#fff;color:var(--navy)}
+  .btn.ghost{border:1px solid #7f9bb0;color:#fff}
+
+  /* Stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:-28px;position:relative;z-index:2}
+  .stat{background:var(--card);padding:18px 18px 16px}
+  .stat b{display:block;font-family:var(--serif);font-size:30px;font-weight:normal;color:var(--navy)}
+  .stat span{font-size:13.5px;color:var(--muted)}
+
+  section{padding:64px 0 8px}
+  h2{font-family:var(--serif);font-weight:normal;font-size:32px;margin:0 0 6px;color:var(--navy)}
+  .sub{color:var(--muted);margin:0 0 28px;max-width:760px}
+  .tag{display:inline-block;font-family:var(--mono);font-size:11.5px;letter-spacing:.8px;text-transform:uppercase;padding:3px 8px;border-radius:4px;background:var(--teal-soft);color:var(--teal);margin-bottom:10px}
+  .tag.amber{background:var(--amber-soft);color:var(--amber)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px}
+  .card h3{margin:0 0 8px;font-size:19px;color:var(--navy)}
+  .note{font-size:13px;color:var(--muted);font-style:italic;margin-top:12px}
+
+  /* Lifecycle */
+  .lifecycle{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;counter-reset:step}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;position:relative;border-top:4px solid var(--teal)}
+  .step.learn{border-top-color:var(--amber)}
+  .step::before{counter-increment:step;content:counter(step,decimal-leading-zero);font-family:var(--mono);font-size:12px;color:var(--muted)}
+  .step h4{margin:4px 0 8px;font-size:16px;color:var(--navy)}
+  .step p{margin:0;font-size:14px;color:#34424f}
+  .step .who{display:block;margin-top:10px;font-size:12.5px;font-family:var(--mono);color:var(--teal)}
+  .step.learn .who{color:var(--amber)}
+  .legend{display:flex;gap:18px;font-size:13px;color:var(--muted);margin:14px 0 0;flex-wrap:wrap}
+  .legend i{display:inline-block;width:14px;height:4px;vertical-align:middle;margin-right:6px}
+
+  /* Grid of samples */
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px}
+
+  /* Waybill */
+  .awb{border:2px solid var(--ink);border-radius:4px;font-size:13px;background:#fff}
+  .awb .row{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--ink)}
+  .awb .row:last-child{border-bottom:0}
+  .awb .cell{padding:8px 10px}
+  .awb .cell+.cell{border-left:1px solid var(--ink)}
+  .awb .full{grid-column:1/-1}
+  .awb label{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);font-family:var(--mono)}
+  .awb .head{background:var(--ink);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:8px 10px;font-family:var(--mono);font-size:12px}
+  .barcode{height:26px;width:150px;background:repeating-linear-gradient(90deg,#fff 0 2px,#fff 2px 3px,#1d2731 3px 4px,#fff 4px 6px,#1d2731 6px 9px,#fff 9px 10px,#1d2731 10px 11px)}
+  .toggle{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:4px 0 12px}
+  .toggle button{border:0;background:#fff;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;color:var(--muted)}
+  .toggle button[aria-pressed="true"]{background:var(--navy);color:#fff}
+  .verdict{margin-top:12px;padding:10px 12px;border-radius:6px;font-size:13.5px}
+  .verdict.bad{background:var(--red-soft);color:#7a2a25}
+  .verdict.good{background:var(--green-soft);color:#1f5435}
+
+  /* Tables */
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:640px}
+  th{background:#eef2f4;text-align:left;font-weight:600;color:var(--navy);padding:9px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+  td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:last-child td{border-bottom:0}
+  td.mono{font-family:var(--mono);font-size:12.5px;white-space:nowrap}
+  td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+  .pill.ok{background:var(--green-soft);color:var(--green)}
+  .pill.go{background:var(--teal-soft);color:var(--teal)}
+  .pill.warn{background:var(--amber-soft);color:var(--amber)}
+  .pill.bad{background:var(--red-soft);color:var(--red)}
+  tr.flag td{background:#fffaf2}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .filters button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+  .filters button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+
+  /* Email */
+  .email{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .email .meta{background:#f3f5f7;padding:12px 16px;font-size:13.5px;border-bottom:1px solid var(--line)}
+  .email .meta div{margin:2px 0}
+  .email .meta b{display:inline-block;width:62px;color:var(--muted);font-weight:600}
+  .email .body{padding:16px;font-size:14.5px}
+  .email .body p{margin:0 0 10px}
+  .email ul{margin:0 0 10px;padding-left:20px}
+
+  /* Scenario */
+  .scenario ol{margin:0;padding-left:22px}
+  .scenario li{margin-bottom:8px}
+
+  /* 90 days */
+  .plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .plan .card{border-left:4px solid var(--teal)}
+  .plan h3 span{font-family:var(--mono);font-size:12px;color:var(--muted);display:block;font-weight:normal}
+  .plan ul{margin:0;padding-left:18px;font-size:14.5px}
+
+  /* Timeline */
+  .timeline{border-left:2px solid var(--line);margin-left:6px;padding-left:22px}
+  .tl{position:relative;margin-bottom:24px}
+  .tl::before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--teal)}
+  .tl h3{margin:0;font-size:17px;color:var(--navy)}
+  .tl .when{font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+  .tl p{margin:6px 0 0;font-size:14.5px;max-width:780px}
+
+  footer{margin-top:64px;background:var(--navy);color:#cfe0ea;padding:36px 0;font-size:14px}
+  footer a{color:#fff}
+  footer .disclaimer{font-size:12.5px;color:#9fb4c4;margin-top:14px;max-width:780px}
+
+  @media (min-width:900px){ .lifecycle{grid-template-columns:repeat(4,1fr)} }
+  @media (max-width:640px){
+    nav ul{display:none}
+    .route{display:none}
+    h1 br{display:none}
+    .stat:last-child{grid-column:1/-1}
+    .awb .row{grid-template-columns:1fr}
+    .awb .cell+.cell{border-left:0;border-top:1px solid var(--ink)}
+  }
+  @media print{
+    nav{display:none}
+    body{background:#fff}
+    section{padding-top:28px;break-inside:avoid-page}
+    header.hero{padding:28px 0}
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Portfolio sections">
+  <div class="wrap">
+    <div class="brand">Pragathi Dadigamuwa</div>
+    <ul>
+      <li><a href="#lifecycle">Shipment lifecycle</a></li>
+      <li><a href="#samples">Work samples</a></li>
+      <li><a href="#scenario">Problem solving</a></li>
+      <li><a href="#plan">First 90 days</a></li>
+      <li><a href="#experience">Experience</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Portfolio · Client Operations Coordinator – Graduate</div>
+    <h1>Moving goods across borders,<br>one well-documented shipment at a time.</h1>
+    <p class="lede">I'm a Master of Digital Business graduate with hands-on export supply chain experience. At Brandix, I completed DHL air waybills and descriptions of goods for every new style, tracked each sample to delivery and kept 10+ suppliers on schedule for global brands. This portfolio shows how I work.</p>
+    <div class="route" aria-hidden="true">
+      <span class="dot"></span>SUPPLIER<span class="dash"></span>
+      <span class="dot"></span>DOCUMENTS<span class="dash"></span>
+      <span class="dot"></span>DISPATCH<span class="dash"></span>
+      <span class="dot"></span>TRACKING<span class="dash"></span>
+      <span class="dot"></span>CLIENT
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="mailto:pragathidadigamuwa15@gmail.com">pragathidadigamuwa15@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/pragathi-dadigamuwa" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="tel:+64225446236">+64 22 544 6236</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><b>30+</b><span>styles shipped as samples to overseas customers via DHL</span></div>
+    <div class="stat" role="listitem"><b>50+</b><span>purchase orders checked and approved every week</span></div>
+    <div class="stat" role="listitem"><b>10+</b><span>trim &amp; packaging suppliers coordinated</span></div>
+    <div class="stat" role="listitem"><b>1,000+</b><span>online orders managed through courier dispatch</span></div>
+    <div class="stat" role="listitem"><b>100+</b><span>customer issues resolved by phone, email &amp; in person</span></div>
+  </div>
+</div>
+
+<!-- LIFECYCLE -->
+<section id="lifecycle">
+  <div class="wrap">
+    <span class="tag">How I think about a shipment</span>
+    <h2>The shipment lifecycle: what I've done, and what I'm ready to learn</h2>
+    <p class="sub">Freight forwarding means owning a shipment from origin to final delivery. Here is that journey mapped against my real experience, with the parts Avance will train me on clearly marked.</p>
+    <div class="lifecycle">
+      <div class="step"><h4>Order &amp; supplier readiness</h4><p>Cross-checked 50+ POs a week against BOMs, artwork and approved supplier lists. Chased late orders and agreed delivery schedules.</p><span class="who">Done · Brandix</span></div>
+      <div class="step"><h4>Documentation</h4><p>Completed DHL air waybills and descriptions of goods for every new style's samples. Handled shipping documents for bulk orders.</p><span class="who">Done · Brandix</span></div>
+      <div class="step"><h4>Booking &amp; dispatch</h4><p>Dispatched international courier shipments and coordinated final QC and shipment samples against customer deadlines.</p><span class="who">Done · Brandix</span></div>
+      <div class="step"><h4>Tracking &amp; exceptions</h4><p>Tracked every sample until delivered. Monitored 1,000+ NZ online orders and called couriers directly to fix delays.</p><span class="who">Done · Brandix &amp; Big Barrel</span></div>
+      <div class="step learn"><h4>Customs &amp; MPI clearance</h4><p>NZ Customs entries, MPI biosecurity requirements and compliance checks for imports and exports.</p><span class="who">Ready to learn · Avance training</span></div>
+      <div class="step learn"><h4>CargoWise file management</h4><p>Keeping accurate, compliant job files. I've already learned PLM, nopCommerce and customer portals quickly.</p><span class="who">Ready to learn · Avance training</span></div>
+      <div class="step"><h4>Invoicing &amp; cost control</h4><p>Checked supplier invoices against goods received and raised discrepancies. Processed returns and credit notes.</p><span class="who">Done · Big Barrel &amp; Brandix</span></div>
+      <div class="step"><h4>Client updates</h4><p>Kept global brand customers updated through portals, seasonal calls and PowerPoint update decks.</p><span class="who">Done · Brandix</span></div>
+    </div>
+    <div class="legend"><span><i style="background:var(--teal)"></i>Hands-on experience</span><span><i style="background:var(--amber)"></i>Ready to learn on the job</span></div>
+  </div>
+</section>
+
+<!-- SAMPLES -->
+<section id="samples">
+  <div class="wrap">
+    <span class="tag">Work samples</span>
+    <h2>Recreated samples of my everyday work</h2>
+    <p class="sub">Every example below is recreated from tasks I really did. Names, reference numbers and figures are illustrative, to protect my former employers' and customers' confidential information.</p>
+
+    <div class="grid2">
+      <!-- 1. Waybill -->
+      <div class="card">
+        <span class="tag">Sample 1 · Export documentation</span>
+        <h3>Air waybill &amp; description of goods</h3>
+        <p style="margin:0 0 6px;font-size:14.5px">The description of goods is what customs reads first. A vague one causes holds and delays. Toggle to compare:</p>
+        <div class="toggle" role="group" aria-label="Description quality">
+          <button type="button" aria-pressed="false" data-desc="weak">Weak description</button>
+          <button type="button" aria-pressed="true" data-desc="strong">Customs-ready description</button>
+        </div>
+        <div class="awb" aria-label="Recreated express air waybill">
+          <div class="head"><span>EXPRESS AIR WAYBILL · RECREATED SAMPLE</span><span class="barcode" aria-hidden="true"></span></div>
+          <div class="row">
+            <div class="cell"><label>Shipper</label>Product Development Team<br>Apparel manufacturer, Biyagama EPZ<br>Sri Lanka</div>
+            <div class="cell"><label>Receiver</label>Product Approvals, Brand Customer A<br>New York, NY<br>United States</div>
+          </div>
+          <div class="row">
+            <div class="cell"><label>Pieces / Weight</label>1 pc · 0.8 kg</div>
+            <div class="cell"><label>Dimensions</label>30 × 25 × 8 cm</div>
+          </div>
+          <div class="row">
+            <div class="cell full"><label>Full description of goods</label>
+              <span id="desc-text">Women's knitted briefs, 92% nylon / 8% elastane, 3 pieces, size M. Pre-production samples for buyer approval, not for resale.</span>
+            </div>
+          </div>
+          <div class="row">
+            <div class="cell"><label>Declared value</label><span id="desc-value">USD 15.00 (samples)</span></div>
+            <div class="cell"><label>Shipper's reference</label>STYLE-2417 / PP SAMPLE</div>
+          </div>
+        </div>
+        <div class="verdict good" id="desc-verdict">Clear on what it is, what it's made of, how many, and why it's being sent. Customs can assess it without querying the shipment.</div>
+        <p class="note">I completed waybills like this for the samples of each of my 30+ styles and tracked every one until delivered.</p>
+      </div>
+
+      <!-- 2. Email -->
+      <div class="card">
+        <span class="tag">Sample 2 · Proactive client update</span>
+        <h3>Telling a client about a delay before they ask</h3>
+        <div class="email">
+          <div class="meta">
+            <div><b>To:</b> Operations Manager, Client B</div>
+            <div><b>Subject:</b> SMP-0418: one-day delay, new ETA Thursday</div>
+          </div>
+          <div class="body">
+            <p>Hi Sarah,</p>
+            <p>A quick heads-up on your approval samples for STYLE-2421:</p>
+            <ul>
+              <li><b>What happened:</b> the courier missed its connection at the hub due to weather.</li>
+              <li><b>New ETA:</b> Thursday by 12pm (originally Wednesday).</li>
+              <li><b>What I've done:</b> confirmed the new flight with the courier and kept the priority service.</li>
+              <li><b>Impact:</b> your approval meeting on Friday is still on track.</li>
+            </ul>
+            <p>I'll confirm as soon as it's delivered. Call me any time on 022 544 6236.</p>
+            <p>Kind regards,<br>Pragathi</p>
+          </div>
+        </div>
+        <p class="note">This is the format I used with brand customers and online shoppers: what happened, the new date, what I've done, and what it means for them.</p>
+      </div>
+    </div>
+
+    <!-- 3. Tracker -->
+    <div class="card" style="margin-top:20px">
+      <span class="tag">Sample 3 · Shipment tracking</span>
+      <h3>Daily shipment tracker with exceptions flagged</h3>
+      <p style="margin:0 0 12px;font-size:14.5px">I start each day with exceptions first. Filter the tracker to see how I triage:</p>
+      <div class="filters" role="group" aria-label="Filter shipments">
+        <button type="button" aria-pressed="true" data-filter="all">All shipments</button>
+        <button type="button" aria-pressed="false" data-filter="exception">Needs action</button>
+        <button type="button" aria-pressed="false" data-filter="transit">In transit</button>
+        <button type="button" aria-pressed="false" data-filter="delivered">Delivered</button>
+      </div>
+      <div class="tablewrap">
+        <table id="tracker">
+          <thead><tr><th>Ref</th><th>Client</th><th>Route</th><th>Dispatched</th><th>Due</th><th>Status</th><th>Next action</th></tr></thead>
+          <tbody>
+            <tr data-s="delivered"><td class="mono">SMP-0412</td><td>Brand A</td><td>CMB → JFK</td><td>04 Mar</td><td>07 Mar</td><td><span class="pill ok">Delivered</span></td><td>Receipt confirmed by customer. Closed.</td></tr>
+            <tr data-s="exception" class="flag"><td class="mono">SMP-0418</td><td>Brand B</td><td>CMB → AMS</td><td>05 Mar</td><td>08 Mar</td><td><span class="pill bad">Missed connection</span></td><td>New ETA confirmed with courier. Client emailed (see Sample 2).</td></tr>
+            <tr data-s="transit"><td class="mono">SMP-0420</td><td>Brand A</td><td>CMB → JFK</td><td>06 Mar</td><td>09 Mar</td><td><span class="pill go">In transit</span></td><td>On schedule. Check again at 3pm.</td></tr>
+            <tr data-s="exception" class="flag"><td class="mono">SMP-0422</td><td>Brand C</td><td>CMB → LAX</td><td>06 Mar</td><td>09 Mar</td><td><span class="pill warn">Customs query</span></td><td>Courier asked for fibre content. Sent the updated description of goods within the hour.</td></tr>
+            <tr data-s="transit"><td class="mono">SMP-0425</td><td>Brand B</td><td>CMB → AMS</td><td>07 Mar</td><td>10 Mar</td><td><span class="pill go">In transit</span></td><td>On schedule.</td></tr>
+            <tr data-s="delivered"><td class="mono">SMP-0409</td><td>Brand C</td><td>CMB → LAX</td><td>02 Mar</td><td>05 Mar</td><td><span class="pill ok">Delivered</span></td><td>Delivered a day early. Approval chased for Friday.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">This is a recreated version of how I tracked Brandix samples to delivery and NZ online orders through courier dispatch. All references are illustrative.</p>
+    </div>
+
+    <div class="grid2" style="margin-top:20px">
+      <!-- 4. Invoice check -->
+      <div class="card">
+        <span class="tag">Sample 4 · Invoice &amp; cost control</span>
+        <h3>Supplier invoice vs goods received</h3>
+        <div class="tablewrap">
+          <table style="min-width:420px">
+            <thead><tr><th>Line</th><th>Invoiced</th><th>Received</th><th>Result</th></tr></thead>
+            <tbody>
+              <tr><td>Product line 1 (12-pack)</td><td class="num">20</td><td class="num">20</td><td><span class="pill ok">Match</span></td></tr>
+              <tr class="flag"><td>Product line 2 (6-pack)</td><td class="num">15</td><td class="num">12</td><td><span class="pill bad">Short 3</span></td></tr>
+              <tr><td>Product line 3 (case)</td><td class="num">8</td><td class="num">8</td><td><span class="pill ok">Match</span></td></tr>
+              <tr class="flag"><td>Product line 4 (unit price)</td><td class="num">$24.90</td><td class="num">$22.50 agreed</td><td><span class="pill warn">Price variance</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:14px;margin:12px 0 0"><b>Action:</b> raised both lines with the supplier and the delivery company, requested a credit note, and updated stock in the system the same day.</p>
+        <p class="note">Recreated from my line-by-line invoice checks at Big Barrel. This is the same discipline that freight invoicing and cost control need.</p>
+      </div>
+
+      <!-- 5. Quote comparison -->
+      <div class="card">
+        <span class="tag">Sample 5 · Supplier quotes</span>
+        <h3>Comparing quotes against target cost</h3>
+        <div class="tablewrap">
+          <table style="min-width:420px">
+            <thead><tr><th>Woven label quote</th><th>Unit price</th><th>MOQ</th><th>Lead time</th></tr></thead>
+            <tbody>
+              <tr><td>Target cost</td><td class="num"><b>USD 0.045</b></td><td class="num">n/a</td><td class="num">≤ 14 days</td></tr>
+              <tr class="flag"><td>Supplier X (first quote)</td><td class="num">0.052</td><td class="num">5,000</td><td class="num">12 days</td></tr>
+              <tr><td>Supplier X (revised)</td><td class="num">0.044</td><td class="num">3,000</td><td class="num">12 days</td></tr>
+              <tr><td>Supplier Y</td><td class="num">0.047</td><td class="num">10,000</td><td class="num">18 days</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:14px;margin:12px 0 0"><b>Outcome:</b> I flagged Supplier X's first quote as above target, negotiated price and MOQ, and the revised quote came in under target with a workable lead time.</p>
+        <p class="note">Recreated from my label sourcing at Brandix. Most revised quotes I negotiated came in at or under target cost.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCENARIO -->
+<section id="scenario">
+  <div class="wrap">
+    <span class="tag amber">Problem solving · How I'd approach it</span>
+    <h2>Scenario: a client's import is held at the border</h2>
+    <p class="sub">I haven't worked a New Zealand import clearance yet. This is how I would think it through on day one, before learning Avance's own processes.</p>
+    <div class="card scenario">
+      <p style="margin-top:0"><b>The situation:</b> a client's container of furniture has arrived in Auckland, and MPI has directed it for a biosecurity inspection. The client needs the stock for a weekend sale.</p>
+      <ol>
+        <li><b>Get the facts first.</b> What exactly has MPI asked for (inspection, treatment or documents)? Where is the container, and what's the earliest slot?</li>
+        <li><b>Ask a senior operator.</b> I'd check what I don't know with an experienced colleague instead of guessing on a compliance matter.</li>
+        <li><b>Call the client before they call us.</b> Give them the reason, the likely timing and any extra costs, and what we're doing about it.</li>
+        <li><b>Act on the requirements.</b> Supply the missing paperwork or book the inspection or treatment, and confirm transport for as soon as the container is released.</li>
+        <li><b>Keep the file accurate.</b> Record every step, cost and update in the system so anyone in the team can pick it up.</li>
+        <li><b>Prevent the next one.</b> Review what triggered the hold (packaging, documents or declarations) and share it with the client for their next shipment.</li>
+      </ol>
+      <p class="note">This is the same habit I used at Big Barrel and Brandix: get the facts, escalate early, and keep the customer informed until the issue is closed.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PLAN -->
+<section id="plan">
+  <div class="wrap">
+    <span class="tag">My plan</span>
+    <h2>My first 90 days at Avance</h2>
+    <p class="sub">How I'd go from graduate to trusted coordinator for my own client portfolio.</p>
+    <div class="plan">
+      <div class="card"><h3><span>Days 1–30</span>Learn the system</h3>
+        <ul><li>Complete CargoWise training and shadow experienced operators</li><li>Learn the NZ Customs and MPI clearance steps for imports and exports</li><li>Master Incoterms 2020 and Avance's job-file standards</li></ul></div>
+      <div class="card"><h3><span>Days 31–60</span>Run shipments with support</h3>
+        <ul><li>Handle bookings, documents and tracking on live files, with checks</li><li>Build a daily exception tracker for my shipments</li><li>Start building relationships with carriers and overseas agents</li></ul></div>
+      <div class="card"><h3><span>Days 61–90</span>Own my clients</h3>
+        <ul><li>Take ownership of a starter client portfolio, end to end</li><li>Send clients proactive updates and regular reports</li><li>Check invoicing and costs on every file before it closes</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <span class="tag">Experience</span>
+    <h2>Where this comes from</h2>
+    <div class="timeline" style="margin-top:24px">
+      <div class="tl"><h3>Temporary Duty Manager · Big Barrel, New Zealand</h3><div class="when">Mar 2026 – Nov 2026</div>
+        <p>Managed 1,000+ online and click-and-collect orders through courier dispatch, checked supplier invoices against deliveries, reduced stock discrepancies over successive stocktakes of 200+ lines, and resolved 100+ customer issues.</p></div>
+      <div class="tl"><h3>Master of Digital Business (Level 9) · Eastern Institute of Technology, NZ</h3><div class="when">Apr 2025 – Sep 2026</div>
+        <p>Relevant coursework includes Strategic Procurement, Partnerships &amp; Outsourcing, with a report on supplier selection and contracting at Airbus SE.</p></div>
+      <div class="tl"><h3>Product Development Merchandiser · Brandix Apparel Solutions, Sri Lanka</h3><div class="when">Nov 2023 – Apr 2025</div>
+        <p>Coordinated 30+ styles (10,000+ units per bulk order) for global brands including Calvin Klein (PVH), Harper Wilde and Basic Resources. Completed DHL air waybills for approval samples, approved 50+ POs a week and kept 10+ suppliers on schedule.</p></div>
+      <div class="tl"><h3>Bachelor of Management (Honours), Retail Marketing &amp; Branding · CINEC Campus</h3><div class="when">Oct 2020 – Jan 2025</div>
+        <p>First Class Honours, GPA 3.88/4.00, Dean's List for five semesters. My quantitative research project analysed 315 survey responses on what drives apparel export performance.</p></div>
+      <div class="tl"><h3>Junior Executive · Building Services Consultants &amp; Contractors, Sri Lanka</h3><div class="when">Jan 2019 – Dec 2021</div>
+        <p>First point of contact for 50+ clients, kept daily cash flow records in Excel, and kept client service running through COVID-19 restrictions.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>Pragathi Dadigamuwa</b> · Auckland · Open work rights (Post-Study Work Visa to Oct 2029) · Available immediately</div>
+    <div style="margin-top:6px"><a href="mailto:pragathidadigamuwa15@gmail.com">pragathidadigamuwa15@gmail.com</a> · <a href="https://www.linkedin.com/in/pragathi-dadigamuwa" target="_blank" rel="noopener">LinkedIn</a> · +64 22 544 6236</div>
+    <p class="disclaimer">All work samples on this page are recreations made for this portfolio. They reflect tasks I performed, but the names, reference numbers, prices and quantities are illustrative and are not real company records. No confidential information from former employers or their customers is shown.</p>
+  </div>
+</footer>
+
+<script>
+  // Description-of-goods toggle
+  (function(){
+    var data = {
+      weak:{text:"Samples", value:"USD 0.00", cls:"bad",
+            verdict:"Too vague. Customs can't tell what the goods are, what they're made of or why they're being sent, so the shipment is likely to be queried and delayed."},
+      strong:{text:"Women's knitted briefs, 92% nylon / 8% elastane, 3 pieces, size M. Pre-production samples for buyer approval, not for resale.",
+            value:"USD 15.00 (samples)", cls:"good",
+            verdict:"Clear on what it is, what it's made of, how many, and why it's being sent. Customs can assess it without querying the shipment."}
+    };
+    var btns = document.querySelectorAll('[data-desc]');
+    btns.forEach(function(b){
+      b.addEventListener('click', function(){
+        var d = data[b.dataset.desc];
+        btns.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        document.getElementById('desc-text').textContent = d.text;
+        document.getElementById('desc-value').textContent = d.value;
+        var v = document.getElementById('desc-verdict');
+        v.className = 'verdict ' + d.cls; v.textContent = d.verdict;
+      });
+    });
+  })();
+  // Tracker filter
+  (function(){
+    var fb = document.querySelectorAll('[data-filter]');
+    var rows = document.querySelectorAll('#tracker tbody tr');
+    fb.forEach(function(b){
+      b.addEventListener('click', function(){
+        fb.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        rows.forEach(function(r){ r.hidden = !(b.dataset.filter === 'all' || r.dataset.s === b.dataset.filter); });
+      });
+    });
+  })();
+</script>
+</body>
+</html>
